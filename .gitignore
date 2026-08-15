@@ -1,0 +1,22 @@
+# Warehouse — regenerable from raw CSV + load script, so don't commit it
+data/*.duckdb
+data/*.duckdb.wal
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# dbt
+dbt_telco/target/
+dbt_telco/dbt_packages/
+dbt_telco/logs/
+
+# ML artifacts (commit small ones deliberately if you want)
+artifacts/*.pkl
+artifacts/*.joblib
+
+# OS
+.DS_Store
