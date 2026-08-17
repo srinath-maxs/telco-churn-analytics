@@ -1,0 +1,16 @@
+# Phase 1
+duckdb
+pandas
+
+# Phase 2 (EDA) — uncomment as you reach each phase
+ jupyter
+ matplotlib
+ seaborn
+
+# Phase 3 (dbt on DuckDB)
+# dbt-duckdb
+
+# Phase 4-5 (modeling & interpretation)
+# scikit-learn
+# xgboost
+# shap
