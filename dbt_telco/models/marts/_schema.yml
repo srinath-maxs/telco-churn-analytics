@@ -1,0 +1,18 @@
+version: 2
+models:
+  - name: telco_churn_features
+    description: "Analysis- and ML-ready customer feature table for churn modeling."
+    columns:
+      - name: customer_id
+        data_tests:
+          - unique
+          - not_null
+      - name: churn_flag
+        data_tests:
+          - not_null
+          - accepted_values:
+              values: [0, 1]
+      - name: churn
+        data_tests:
+          - accepted_values:
+              values: ['Yes', 'No']

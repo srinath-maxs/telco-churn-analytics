@@ -1,0 +1,12 @@
+name: 'telco_churn'
+version: '1.0.0'
+profile: 'telco_churn'
+model-paths: ["models"]
+models:
+  telco_churn:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: view
+    marts:
+      +materialized: table
